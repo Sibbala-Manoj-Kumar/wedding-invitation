@@ -1,0 +1,145 @@
+@media(max-width:768px){
+
+.overlay h1{
+
+font-size:48px;
+
+}
+
+.overlay p{
+
+font-size:18px;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+}
+
+/* Mobile Background */
+
+@media screen and (max-width:768px){
+
+.hero{
+
+background:
+linear-gradient(
+rgba(0,0,0,.28),
+rgba(0,0,0,.28)
+),
+
+url("../assets/images/background-mobile.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+background-repeat:no-repeat;
+
+}
+
+}
+
+.couple-name{
+
+    font-size:56px;
+
+    color:#C89A00;
+
+    text-shadow:
+        0 2px 8px rgba(255,255,255,.45);
+
+}
+
+.heart{
+
+    font-size:38px;
+
+    margin:0;
+
+}
+
+@media(max-width:768px){
+
+    #musicBtn{
+
+        width:55px;
+
+        height:55px;
+
+        left:15px;
+
+        bottom:15px;
+
+        font-size:22px;
+
+    }
+
+    #topBtn{
+
+        width:55px;
+
+        height:55px;
+
+        right:15px;
+
+        bottom:15px;
+
+        font-size:22px;
+
+    }
+
+}
+@media (max-width:768px){
+
+    .hero{
+
+        background:
+        linear-gradient(
+            rgba(255,248,240,.12),
+            rgba(255,248,240,.12)
+        ),
+        url("../assets/images/background-mobile.jpg");
+
+        background-size:cover;
+        background-position:center;
+    }
+
+    .hero-content{
+
+        padding:25px;
+
+    }
+
+    .hero h4{
+
+        color:#4A3520;
+
+    }
+
+    .hero p{
+
+        color:#4A3520;
+
+    }
+
+    .event-date{
+
+        color:#5C4325;
+
+        font-weight:600;
+
+    }
+
+}
+#openBtn{
+
+    width:85%;
+
+    max-width:330px;
+
+}
